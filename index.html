@@ -1,4 +1,112 @@
-<div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islamic Capital Market (ICM) Academic e-Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .tab-btn {
+      transition: all 0.2s ease;
+    }
+    .tab-btn.active {
+      background-color: #064e3b; /* emerald-900 */
+      color: #ffffff;
+      border-color: #064e3b;
+      box-shadow: 0 4px 6px -1px rgba(6, 78, 59, 0.2);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- TOP NAVIGATION BAR -->
+  <nav class="sticky top-0 z-50 bg-emerald-950/95 backdrop-blur border-b border-emerald-800 text-white shadow-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#" class="font-bold text-sm md:text-base tracking-tight flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span>
+        <span>ICM Academic e-Portfolio</span>
+      </a>
+      <div class="flex flex-wrap gap-3 md:gap-5 text-xs font-medium text-emerald-100">
+        <a href="#overview" class="hover:text-amber-300 transition">Section I–II</a>
+        <a href="#ecosystem" class="hover:text-amber-300 transition">Section III</a>
+        <a href="#issues" class="hover:text-amber-300 transition">Section IV</a>
+        <a href="#conclusion" class="hover:text-amber-300 transition">Section V</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO HEADER -->
+  <header class="bg-gradient-to-br from-emerald-950 via-emerald-900 to-teal-900 text-white py-14 px-4 sm:px-6 border-b-4 border-amber-400">
+    <div class="max-w-5xl mx-auto space-y-4">
+      <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+        Islamic Capital Market Analysis
+      </span>
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight">
+        Sustainable &amp; Responsible Investment (SRI) Sukuk for Social Impact Financing
+      </h1>
+      <p class="text-emerald-100 max-w-3xl text-sm md:text-base leading-relaxed">
+        A critical review of Sukuk structures, regulatory architecture, stakeholder implications, and market evolution in Malaysia (2014–2026).
+      </p>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-14">
+
+    <!-- SECTION I & II: SUMMARY & STAKEHOLDER IMPLICATIONS -->
+    <section id="overview" class="scroll-mt-20 space-y-6">
+      <div class="border-l-4 border-emerald-800 pl-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Sections I &amp; II</span>
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Article Overview &amp; Stakeholder Perspectives</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 space-y-4">
+        <h3 class="text-lg font-bold text-emerald-900">Interactive Stakeholder Impact Explorer</h3>
+        <p class="text-sm text-slate-600">Select a stakeholder group below to examine how SRI Sukuk structures affect market participants:</p>
+        
+        <div id="stakeholder-tabs" class="flex flex-wrap gap-2">
+          <button onclick="showStakeholder('issuers', this)" class="tab-btn active px-4 py-2 rounded-lg text-xs font-semibold border border-slate-300 bg-slate-100 text-slate-700">
+            Sukuk Issuers &amp; Obligors
+          </button>
+          <button onclick="showStakeholder('investors', this)" class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold border border-slate-300 bg-slate-100 text-slate-700">
+            Institutional &amp; Ethical Investors
+          </button>
+          <button onclick="showStakeholder('regulators', this)" class="tab-btn px-4 py-2 rounded-lg text-xs font-semibold border border-slate-300 bg-slate-100 text-slate-700">
+            Regulators &amp; Shariah Boards
+          </button>
+        </div>
+
+        <div id="stakeholder-content" class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-4 text-sm text-emerald-950 leading-relaxed">
+          Provides practical solutions for structuring performance-contingent returns (pay-for-success model), establishing internal project evaluation processes, and complying with strict annual disclosure mandates.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION III: INSTITUTIONAL ECOSYSTEM -->
+    <section id="ecosystem" class="scroll-mt-20 space-y-6">
+      <div class="border-l-4 border-emerald-800 pl-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Section III</span>
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Institutional &amp; Regulatory Ecosystem</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
+            <h4 class="font-bold text-emerald-900">1. Market Regulators</h4>
+            <p class="mt-1 text-slate-700"><strong>Securities Commission Malaysia (SC) &amp; Bank Negara Malaysia (BNM):</strong> Establish the SRI Sukuk Framework, disclosure guidelines, grant schemes, and monetary liquidity support.</p>
+          </div>
+          <div class="p-4 rounded-xl border border-slate-200 bg-slate-50">
             <h4 class="font-bold text-emerald-900">2. Shariah Bodies</h4>
             <p class="mt-1 text-slate-700"><strong>SC Shariah Advisory Council (SAC) &amp; Firm-Level Advisers:</strong> Determine Shariah principles, review documentation, and ensure compliance throughout the Sukuk lifecycle.</p>
           </div>
@@ -42,22 +150,22 @@
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200">
-              <tr>
+              <tr class="hover:bg-slate-50">
                 <td class="p-3 font-semibold text-emerald-950">1. Impact Measurement &amp; Verification Risk</td>
                 <td class="p-3">Returns hinge on school/teacher KPIs, yet external review is optional for non-retail offers (mandatory under Sukuk PRISMA 2026).</td>
                 <td class="p-3">Weak verification erodes investor trust and raises greenwashing/social-washing concerns.</td>
               </tr>
-              <tr>
+              <tr class="hover:bg-slate-50">
                 <td class="p-3 font-semibold text-emerald-950">2. Debt-Like Structure ("Form vs. Substance")</td>
                 <td class="p-3">Purchase undertaking protects capital; Ihsan Tranche 1 redeemed June 2022 with a 6.22% KPI discount while keeping AAA(s) rating.</td>
                 <td class="p-3">Attracts institutional buyers via predictable returns, but invites Shariah critique over limited true risk-sharing.</td>
               </tr>
-              <tr>
+              <tr class="hover:bg-slate-50">
                 <td class="p-3 font-semibold text-emerald-950">3. Narrow Investor Base &amp; Market Depth</td>
                 <td class="p-3">Dominated by institutions/banks despite Tranche 2 Bursa &amp; crowdfunding access; Malaysia holds 7.5% of global green sukuk size.</td>
                 <td class="p-3">Low secondary liquidity increases entry/exit friction and limits mainstream retail participation.</td>
               </tr>
-              <tr>
+              <tr class="hover:bg-slate-50">
                 <td class="p-3 font-semibold text-emerald-950">4. Thin Empirical Evidence Base</td>
                 <td class="p-3">Relies on secondary literature; authors explicitly call for stakeholder interviews and primary outcome studies.</td>
                 <td class="p-3">Limits long-term viability assessments of social impact sukuk performance.</td>
@@ -67,8 +175,8 @@
         </div>
       </div>
 
-      <!-- Future Directions Placeholder -->
-      <div class="bg-emerald-950 text-white rounded-2xl p-6 space-y-4 border-t-4 border-amber-400">
+      <!-- Future Directions -->
+      <div class="bg-emerald-950 text-white rounded-2xl p-6 space-y-4 border-t-4 border-amber-400 shadow-md">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-lg font-bold text-amber-400">c) Future Directions of the Islamic Capital Market</h3>
           <span class="text-xs bg-white/10 px-3 py-1 rounded-full text-emerald-200">Section IV (c)</span>
